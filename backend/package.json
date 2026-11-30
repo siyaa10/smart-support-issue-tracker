@@ -1,0 +1,28 @@
+{
+  "name": "smart-support-issue-tracker-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Production REST API for Smart Support & Issue Tracking Platform",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && node -e \"import('fs').then(fs => { fs.mkdirSync('dist/db', {recursive:true}); fs.copyFileSync('src/db/schema.sql', 'dist/db/schema.sql'); fs.copyFileSync('src/db/seed.sql', 'dist/db/seed.sql'); })\"",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "db:setup": "tsx src/db/migrate.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

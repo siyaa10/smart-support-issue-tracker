@@ -1,0 +1,69 @@
+// SaaS Design Tokens & Variables
+$primary: #4f46e5;
+$primary-hover: #4338ca;
+$primary-light: #eef2ff;
+$primary-dark: #3730a3;
+
+// Surface & Neutral Colors
+$bg-app: #f8fafc;
+$surface-card: #ffffff;
+$surface-subtle: #f1f5f9;
+$border-color: #e2e8f0;
+$border-light: #f1f5f9;
+
+// Text Colors
+$text-primary: #0f172a;
+$text-secondary: #475569;
+$text-muted: #94a3b8;
+$text-inverse: #ffffff;
+
+// Sidebar Colors (Obsidian Slate Theme)
+$sidebar-bg: #0f172a;
+$sidebar-surface: #1e293b;
+$sidebar-border: #334155;
+$sidebar-text: #f8fafc;
+$sidebar-text-muted: #94a3b8;
+$sidebar-active-pill: rgba(79, 70, 229, 0.15);
+$sidebar-active-text: #818cf8;
+
+// Semantic Status Colors
+$status-open: #0284c7;
+$status-open-bg: #f0f9ff;
+$status-open-border: #bae6fd;
+
+$status-in-progress: #d97706;
+$status-in-progress-bg: #fffbeb;
+$status-in-progress-border: #fde68a;
+
+$status-resolved: #059669;
+$status-resolved-bg: #ecfdf5;
+$status-resolved-border: #a7f3d0;
+
+$status-closed: #475569;
+$status-closed-bg: #f1f5f9;
+$status-closed-border: #cbd5e1;
+
+// Priority Colors
+$priority-low: #64748b;
+$priority-low-bg: #f8fafc;
+$priority-medium: #2563eb;
+$priority-medium-bg: #eff6ff;
+$priority-high: #ea580c;
+$priority-high-bg: #fff7ed;
+$priority-critical: #dc2626;
+$priority-critical-bg: #fef2f2;
+
+// Shadows & Radii
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+$shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
+
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+$radius-full: 9999px;
+
+// Transitions
+$transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-normal: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
