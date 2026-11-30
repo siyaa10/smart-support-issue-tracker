@@ -1,98 +1,75 @@
 # AI Development Log
-
 **Project:** AI-Powered Smart Support & Issue Tracking Platform
 
-## 1. How I Used AI During Development
+## 1. AI Tools Used
 
-I used Antigravity as my main AI coding assistant while developing this project. It helped me with the initial project setup, generating Angular components, implementing backend APIs, connecting the database, and developing different application features.
+During this project, I mainly used:
+- **Antigravity:** To plan and build the application using an AI coding agent.
+- **ChatGPT:** To understand requirements, improve implementation, debug issues and validate the completed features.
 
-I also used ChatGPT whenever I needed help understanding code, fixing errors, checking implementation decisions, and testing different functionalities.
+## 2. Prompts and Instructions Used
 
-Some of the main prompts and instructions I used during development were:
+The following are the main prompts and instructions from my development process. Some wording has been cleaned up for readability while retaining the original intent.
 
-- Create an Angular application for managing support tickets with a dashboard and ticket management features.
-- Implement Angular Signals to manage ticket data and keep the dashboard and ticket list updated.
-- Develop REST APIs using Node.js and Express for creating, updating, deleting, and retrieving tickets.
-- Connect the backend with PostgreSQL for storing tickets, comments, and activity records.
-- Implement an AI feature that can analyse support tickets and suggest possible solutions.
-- Add search, filtering, sorting, comments, and activity tracking functionalities.
+### Prompt 1 – Understanding and Planning the Project
 
-I gave additional instructions whenever I needed to improve or correct a particular feature.
+"I have only a few hours to complete this assessment. I want to use Antigravity to plan and build the complete project. Go through the task document properly and make sure we cover all the requirements. I also need to maintain the prompts and development details because I have to submit an AI development report to my trainer."
 
-## 2. Features Developed with AI Assistance
+### Prompt 2 – Building the Complete Application
 
-I used Antigravity to help develop the major parts of the application. Some of the important features implemented with its assistance were:
+"I need you to build an AI-powered Smart Support and Issue Tracking Platform using Angular 22 for the frontend, Node.js and Express for the backend, and PostgreSQL for the database. Follow the requirements in the assessment document and make sure the frontend and backend are properly connected."
 
-- Dashboard displaying ticket statistics and graphical summaries.
-- Ticket creation, editing, viewing, and deletion.
-- Search, filtering, and sorting options.
-- Assignment of tickets to team members.
-- Status and priority management.
-- Comments and activity timeline.
-- AI-powered solution recommendations.
-- Backend REST APIs and PostgreSQL integration.
+### Prompt 3 – UI and Styling
 
-I reviewed the generated code and made corrections whenever something did not work as expected.
+"Don't make the UI plain or too simple. I want an attractive, professional-looking application with proper styling. Use SCSS and make sure the dashboard, ticket list, forms and ticket details have a consistent design."
 
-## 3. Issues Found and Corrections Made
+### Prompt 4 – Angular Signals and State Management
 
-During development and testing, I came across a few issues that needed attention.
+"Make sure you implement the TicketStore properly using Angular Signals. Keep writable signals private and expose readonly signals. Use computed signals for dashboard statistics and filtering. All ticket operations should go through the store, and changes should reflect across the application without refreshing the page."
 
-- Some frontend unit tests were using Jasmine-specific mocking methods, which were not compatible with the Vitest setup. I updated them to use Vitest.
-- The application test required router configuration, so I added the required router provider.
-- The production build initially showed errors related to dynamic routes during prerendering. I updated the server route configuration to use server rendering for ticket detail and edit pages.
-- The Angular production build also reported component style budget errors. I adjusted the configured style budgets so the existing styles could compile.
-- The SSR application initially showed a host access restriction. I corrected the localhost configuration and verified that the dashboard loaded.
-- The Gemini API key was not configured, so I verified that the application could still provide AI solution recommendations through its rule-based fallback.
+### Prompt 5 – Ticket Management and Backend
 
-After making these corrections, I ran the builds and tests again.
+"Implement all the ticket functionalities mentioned in the task, including creating, editing, deleting, assigning tickets, changing status and priority, comments and activity history. Connect these features to the backend APIs and PostgreSQL database."
 
-## 4. Testing and Validation
+### Prompt 6 – AI Feature
+
+"Add an AI-powered feature that can suggest possible solutions for a support ticket. Use a dedicated service and make sure loading, error and response states are handled properly. It should also work with a fallback if the Gemini API key is not available."
+
+### Prompt 7 – Review and Testing
+
+"Go through the complete application and check whether all the requirements from the assessment are implemented. Test the important functionalities, identify any bugs and fix them. Don't just assume the generated code is correct."
+
+## 3. Development and Corrections
+
+During development, I used Antigravity to generate the initial application structure and implement major features. I then used ChatGPT to understand the generated code, troubleshoot errors and verify the implementation.
+
+Some of the corrections made during development included:
+- Correcting frontend test configuration and test failures.
+- Fixing Angular SSR configuration.
+- Adjusting production build configuration.
+- Testing ticket updates and ensuring dashboard statistics changed correctly.
+- Verifying that comments and assignment/status changes appeared in the activity timeline.
+
+## 4. Testing Performed
 
 I tested the application manually as well as through automated tests.
 
-**Frontend testing**
-- Ran the Angular unit tests.
-- Successfully passed 14 tests across two test files.
+| Testing Area | Result |
+|---|---|
+| Frontend unit tests | 14 tests passed |
+| Backend API integration | 12 tests passed |
+| Ticket CRUD operations | Tested |
+| Search, filters and sorting | Tested |
+| Comments and activity timeline | Tested |
+| AI solution recommendation | Tested using fallback |
+| PostgreSQL connection | Verified |
+| Frontend production build | Successful |
+| Backend production build | Successful |
+| Angular SSR | Verified locally |
 
-**Backend testing**
-- Executed the API integration test script.
-- Successfully passed all 12 API integration tests.
+## 5. Performance Testing
 
-**Manual testing**
-
-I tested the following functionalities:
-
-- Creating, editing, and deleting tickets.
-- Searching using ticket titles and ticket IDs.
-- Filtering by status, priority, category, assignee, and date range.
-- Sorting tickets using different options.
-- Adding comments.
-- Changing ticket status and assigning tickets to different team members.
-- Checking whether activity updates appeared in the timeline.
-- Testing the AI solution recommendation feature.
-
-I also verified that dashboard statistics changed when ticket information was updated.
-
-**Build and SSR testing**
-- Backend production build completed successfully.
-- Angular production build completed successfully.
-- Started the SSR server and verified that the dashboard loaded correctly.
-
-## 5. AI Suggestions and Decisions
-
-During development, I considered different approaches for implementing certain features.
-
-- **NgRx:** I used Angular Signals instead because they were sufficient for managing the application's state without adding unnecessary complexity.
-- **External chart libraries:** I continued with custom SVG charts instead of introducing another charting dependency.
-- **In-memory storage:** I used PostgreSQL so that application data could be stored persistently.
-- **Component-level filter state:** I used centralized state management to keep filter values available while navigating between pages.
-
-These decisions helped keep the implementation manageable and aligned with the assessment requirements.
-
-## 6. Lighthouse Performance Testing
-
-After completing the main implementation, I ran a Lighthouse audit using the mobile configuration.
+I performed a Lighthouse audit on the dashboard.
 
 | Category | Score |
 |---|---:|
@@ -101,12 +78,12 @@ After completing the main implementation, I ran a Lighthouse audit using the mob
 | Best Practices | 100 |
 | SEO | 83 |
 
-The report identified a few colour-contrast and link-accessibility improvements. I kept these as possible future improvements rather than making unnecessary last-minute changes to the working application.
+The audit identified some accessibility improvements, mainly related to colour contrast and link names.
 
-## 7. My Overall Experience
+## 6. Final Reflection
 
-Working on this project helped me understand how different parts of an Angular application work together, especially Angular Signals, services, routing, API integration, and database connectivity.
+Using AI tools helped me complete the project faster and understand how different parts of the application work together. However, I also learned that generated code needs to be checked and tested properly.
 
-Using Antigravity and ChatGPT made development faster, but I also learned that AI-generated code needs to be checked properly. I had to run the application, identify errors, test features, and make corrections before considering the implementation complete.
+I manually tested the important features, corrected issues found during development and verified the builds and API operations.
 
-Overall, this project gave me practical experience with AI-assisted development, debugging, testing, and building a full-stack application.
+The Gemini API key was not configured during final testing, so the AI solution feature was validated using its rule-based fallback. Improving accessibility and expanding automated test coverage are areas for future improvement.
