@@ -17,7 +17,7 @@
 | API Documentation | `API_SPECIFICATION.md` | Verified against actual HTTP responses | [ ] Pending verification |
 | AI Development Workflow Report | `AI_DEVELOPMENT_LOG.md` | Detailed review of prompts, agentic features, rejected code | [ ] Pending verification |
 | Unit Tests for Store & Services | `frontend/src/app/state/ticket.store.spec.ts` | `npm.cmd test` passes store and service tests | [ ] Pending verification |
-| Lighthouse Performance Plan & Report | `LIGHTHOUSE_REPORT.md` | Chrome DevTools Lighthouse audit (Performance, Accessibility >= 90) | [ ] Pending verification |
+| Lighthouse Performance Plan & Report | `lighthouse-report.html` | Chrome DevTools Lighthouse audit (Performance, Accessibility >= 90) | [ ] Pending verification |
 
 ---
 
